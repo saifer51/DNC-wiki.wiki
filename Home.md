@@ -1,1 +1,1 @@
-Welcome to the DNC-wiki wiki!
+welcome to Day & Night Craft wiki
