@@ -1,2 +1,11 @@
-XPStorege
-![](https://static.planetminecraft.com/files/image/minecraft/data-pack/2023/547/16691173-pmc-title_l.webp)
+**XPStorege**
+
+Храните опыт в банках и обратно!
+Чтобы накопить Опыт: Бросьте густое зелье в котел, а затем наполните его ведром с водой!
+Для этого вам также понадобится 50 Очков Опыта.
+Выпейте банку EXP, чтобы без потерь получить опыт обратно.
+Это также восстанавливает инструменты для починки.
+
+**более подробно**
+https://www.planetminecraft.com/data-pack/store-exp-in-items-xpstorage-1-18x/
+
